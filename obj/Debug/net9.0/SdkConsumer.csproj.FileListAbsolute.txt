@@ -1,0 +1,17 @@
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\bin\Debug\net9.0\SdkConsumer.exe
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\bin\Debug\net9.0\SdkConsumer.deps.json
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\bin\Debug\net9.0\SdkConsumer.runtimeconfig.json
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\bin\Debug\net9.0\SdkConsumer.dll
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\bin\Debug\net9.0\SdkConsumer.pdb
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\bin\Debug\net9.0\Csharp-Sdk.dll
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.csproj.AssemblyReference.cache
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.AssemblyInfoInputs.cache
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.AssemblyInfo.cs
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.csproj.CoreCompileInputs.cache
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsu.789DBEC0.Up2Date
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.dll
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\refint\SdkConsumer.dll
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.pdb
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\SdkConsumer.genruntimeconfig.cache
+C:\Users\paakw\Desktop\projects\csharp\SdkConsumer\obj\Debug\net9.0\ref\SdkConsumer.dll
