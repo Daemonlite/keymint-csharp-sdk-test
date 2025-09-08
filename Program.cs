@@ -23,15 +23,13 @@ class Program
         var accessToken = Environment.GetEnvironmentVariable("KEYMINT_ACCESS_TOKEN");
         var productId = Environment.GetEnvironmentVariable("KEYMINT_PRODUCT_ID");
 
-        logger.LogInformation("Starting KeyMint SDK test...");
-        logger.LogInformation($"Using base URL: https://api.keymint.dev");
-        logger.LogInformation($"Access token: {accessToken[..5]}...{accessToken[^5..]}");
-
         if (string.IsNullOrEmpty(accessToken) || string.IsNullOrEmpty(productId))
         {
             logger.LogError("Please set the KEYMINT_ACCESS_TOKEN and KEYMINT_PRODUCT_ID environment variables.");
             return;
         }
+
+        logger.LogInformation($"Access token: {accessToken[..5]}...{accessToken[^5..]}");
 
         var sdk = new KeyMintSDK(accessToken, logger: logger);
 
