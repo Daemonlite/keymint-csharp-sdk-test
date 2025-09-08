@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Text.Json.Serialization;
 using System.Threading.Tasks;
-using Keymint.CsharpSdk;
-using Keymint.CsharpSdk.Services;
+using KeyMint;
+using KeyMint.Services;
 using Microsoft.Extensions.Logging;
 
 class Program
